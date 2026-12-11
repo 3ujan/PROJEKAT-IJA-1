@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASV Vučko | Kontakt</title>
+  <link rel="stylesheet" href="../css/glavna.css">
+  <link rel="stylesheet" href="../css/kontakt.css">
+  <link rel="icon" href="../slike/logo.png">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <nav class="meni-okvir">
+      <a href="../index.html" class="logo-link">
+        <img src="../slike/logo.png" alt="Logo" class="logo-slika">
+        <b class="naziv">ASV Vučko | Servis</b>
+      </a>
+
+      <input type="checkbox" id="cek-meni" class="cek-meni">
+      <label for="cek-meni" class="hamburger">&#9776;</label>
+
+      <ul class="linkovi">
+        <li><a href="../index.html">Početna</a></li>
+        <li><a href="usluge.html">Usluge</a></li>
+        <li><a href="onama.html">O nama</a></li>
+        <li><a href="kontakt.html" class="aktivan">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="vrh-stranice">
+      <div class="sadrzaj">
+        <b class="oznaka-vrh">ASV VUČKO</b>
+        <h1>KONTAKT I ZAKAZIVANJE</h1>
+        <p>Pozovite nas ili pošaljite poruku preko forme da dogovorimo pregled i termin.</p>
+      </div>
+    </div>
+
+    <div class="blok-svetlo">
+      <div class="sadrzaj">
+        <div class="kontakt-raspored">
+          <div class="kontakt-leva">
+            <div class="info-kutija">
+              <h3>ADRESA</h3>
+              <p>Ive Lole Ribara 95, Bačko Dobro Polje</p>
+            </div>
+
+            <div class="info-kutija">
+              <h3>TELEFON</h3>
+              <p>060 / 438-910-5</p>
+            </div>
+
+            <div class="info-kutija">
+              <h3>DRUŠTVENE MREŽE</h3>
+              <p>Instagram: <a href="https://www.instagram.com/asv_vucko/" class="kmreze"> @asv_vucko</a> | TikTok: <a href="https://www.tiktok.com/@vucko_asv" class="kmreze">@vucko_asv</a></p>
+            </div>
+
+            <div class="info-kutija">
+              <h3>RADNO VREME</h3>
+              <table class="tabela-vreme">
+                <tr>
+                  <td>Ponedeljak - Subota</td>
+                  <td class="vreme-desno">08:00 - 19:00</td>
+                </tr>
+                <tr>
+                  <td>Nedelja</td>
+                  <td class="vreme-desno">13:00 - 19:00</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="forma-kutija">
+            <h2>POŠALJI PORUKU</h2>
+            <p class="forma-opis">Polja označena sa * su obavezna. Odgovaramo u najkraćem roku.</p>
+
+            <form action="#" method="post">
+              <div class="forma-red">
+                <div class="polje">
+                  <label for="ime">Ime i prezime *</label>
+                  <input type="text" id="ime" name="ime" placeholder="Dejan Vučković" required>
+                </div>
+
+                <div class="polje">
+                  <label for="telefon">Telefon *</label>
+                  <input type="tel" id="telefon" name="telefon" placeholder="060 / 438-910-5" required>
+                </div>
+              </div>
+
+              <div class="forma-red">
+                <div class="polje">
+                  <label for="vozilo">Marka i model vozila *</label>
+                  <input type="text" id="vozilo" name="vozilo" placeholder="VW Golf 7 2.0 TDI" required>
+                </div>
+
+                <div class="polje">
+                  <label for="usluga">Vrsta usluge *</label>
+                  <select id="usluga" name="usluga" required>
+                    <option value="">Izaberi uslugu</option>
+                    <option value="varenje">Varenje i krpljenje auspuha</option>
+                    <option value="lonci">Lonci, pletenice i nastavci</option>
+                    <option value="dpf">Katalizatori, DPF i mehanika</option>
+                    <option value="custom">Straight pipe, downpipe i interkuleri</option>
+                    <option value="bravarija">Bravarija i ostalo</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="polje">
+                <label for="datum">Željeni datum</label>
+                <input type="date" id="datum" name="datum">
+              </div>
+
+              <div class="polje">
+                <label for="poruka">Poruka</label>
+                <textarea id="poruka" name="poruka" placeholder="Napišite opis problema ili želju koju imate..."></textarea>
+              </div>
+
+              <div class="saglasnost">
+                <input type="checkbox" id="saglasnost" name="saglasnost" required>
+                <label for="saglasnost">Saglasan sam da me ASV Vučko kontaktira povodom ovog upita. *</label>
+              </div>
+
+              <div class="forma-dugmad">
+                <button type="submit" class="dugme-gold">Pošalji</button>
+                <button type="reset" class="dugme-reset">Obriši</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="futer">
+    <div class="sadrzaj futer-red">
+      <div class="futer-deo">
+        <b class="nazivfoter">ASV VUČKO | SERVIS</b>
+        <p>Auspuh servis, redovni servisi, kočnice i trap za putnička vozila.</p>
+        <b class="nazivfoter">Društvene mreže</b><br>
+        <b class="mreze">
+            <a href="https://www.instagram.com/asv_vucko/"><img src="../slike/ig.png" alt="insta"></a>
+            <a href="https://www.tiktok.com/@vucko_asv"><img src="../slike/tiktok.png" alt="tiktok"></a>
+        </b>
+      </div>
+      <div class="futer-deo">
+        <h3>Stranice</h3>
+        <ul class="futer-lista">
+          <li><a href="../index.html">Početna</a></li>
+          <li><a href="onama.html">O nama</a></li>
+          <li><a href="usluge.html">Usluge</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="futer-deo">
+        <h3>Lokacija</h3>
+        <p>Ive Lole Ribara 95, Bačko Dobro Polje</p>
+        <p>Telefon: 060 / 438-910-5</p>
+        <p>Pon - Sub: 08:00 - 19:00</p>
+        <p>Nedelja: 13:00 - 19:00</p>
+      </div>
+    </div>
+    <p class="kopirajt">ASV VUČKO | SERVIS &copy; 2019</p>
+  </footer>
+
+</body>
+</html>
